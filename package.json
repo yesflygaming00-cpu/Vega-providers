@@ -1,0 +1,1 @@
+{"description":"Farhan's Vega providers: a local-server provider with a bundled local media server.","name":"farhan-vega-providers","private":true,"scripts":{"build":"node build.mjs","serve":"python3 farhan_local_server.py"},"version":"1.0.0"}
